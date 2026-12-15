@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Muhammad Rhamadani — Portofolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="public-page">
+  <!-- 5.1 Sticky Navigation Header -->
+  <header id="site-header" class="navbar">
+    <div class="container navbar-inner">
+      <a href="#hero-section" class="brand-logo" aria-label="Beranda Muhammad Rhamadani">
+        <svg class="brand-mark" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M12 2L21 7V17L12 22L3 17V7L12 2Z" stroke="#E63917" stroke-width="1.5"/>
+          <path d="M12 2V22M3 7L21 17M21 7L3 17" stroke="#FFFFFF" stroke-width="1.2" stroke-opacity="0.7"/>
+        </svg>
+        <span class="brand-wordmark">RAMA<span class="text-accent">DEV</span></span>
+      </a>
+
+      <nav id="primary-nav" aria-label="Navigasi Utama">
+        <ul id="nav-links" class="nav-links">
+          <li><a href="#hero-section" class="nav-link is-active">Beranda</a></li>
+          <li><a href="#stats-section" class="nav-link">Statistik</a></li>
+          <li><a href="#focus-section" class="nav-link">Fokus</a></li>
+          <li><a href="#portfolio-section" class="nav-link">Karya</a></li>
+          <li><a href="#closing-section" class="nav-link">Motto</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="admin.html" class="icon-btn" title="Admin Login" aria-label="Admin Login">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="12" cy="8" r="4" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M5 20C5 16.6863 8.13401 14 12 14C15.866 14 19 16.6863 19 20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+        </a>
+        <a href="#portfolio-section" class="btn btn-primary btn-sm">
+          <span>Jelajahi</span>
+          <span class="btn-icon" aria-hidden="true">
+            <svg width="10" height="10" viewBox="0 0 24 24" fill="none">
+              <path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+        </a>
+        <button
+          id="nav-toggle-btn"
+          class="nav-toggle-btn"
+          type="button"
+          aria-expanded="false"
+          aria-controls="nav-links"
+          aria-label="Buka menu navigasi"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 1. Hero Section (2.4 Hero Ambient Mesh Gradient) -->
+    <section id="hero-section" class="hero-section hero-ambient-bg">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <p id="owner-role" class="eyebrow role-badge">Siswa RPL</p>
+          <h1 id="owner-name" class="hero-title">
+            MUHAMMAD <span class="text-accent">RHAMADANI</span>
+          </h1>
+          <p id="owner-intro" class="hero-intro">
+            Hai, saya Rama dari 10 RPL 2. Saya adalah seorang murid kelas 10 di SMKN 1 Cibinong yang sedang belajar tentang Web Development.
+          </p>
+          <div id="social-links" class="social-links">
+            <a
+              id="github-link"
+              class="btn btn-primary"
+              href="https://github.com/rh885-source"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span>GitHub: rh885-source</span>
+              <span class="btn-icon" aria-hidden="true">
+                <svg width="10" height="10" viewBox="0 0 24 24" fill="none">
+                  <path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+            </a>
+            <a
+              id="instagram-link"
+              class="btn btn-outline"
+              href="https://instagram.com/rambasjg"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span>Instagram: @rambasjg</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Geometris 3D Wireframe Visual -->
+        <div class="hero-visual reveal" aria-hidden="true">
+          <div class="hero-wireframe-box">
+            <svg class="hero-wireframe-svg" viewBox="0 0 360 360" fill="none">
+              <defs>
+                <radialGradient id="heroCoreGlow" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#E63917" stop-opacity="0.45"/>
+                  <stop offset="60%" stop-color="#4A145C" stop-opacity="0.28"/>
+                  <stop offset="100%" stop-color="#050505" stop-opacity="0"/>
+                </radialGradient>
+              </defs>
+              <circle cx="180" cy="180" r="150" fill="url(#heroCoreGlow)"/>
+              <polygon points="180,32 308,106 308,254 180,328 52,254 52,106" stroke="#3D3D3D" stroke-width="1"/>
+              <polygon points="180,68 276,124 276,236 180,292 84,236 84,124" stroke="#E63917" stroke-width="1.2" stroke-opacity="0.85"/>
+              <polygon points="180,104 244,141 244,219 180,256 116,219 116,141" stroke="#FFFFFF" stroke-width="1" stroke-opacity="0.45"/>
+              <line x1="180" y1="32" x2="180" y2="328" stroke="#262626" stroke-width="1"/>
+              <line x1="52" y1="106" x2="308" y2="254" stroke="#262626" stroke-width="1"/>
+              <line x1="308" y1="106" x2="52" y2="254" stroke="#262626" stroke-width="1"/>
+              <circle cx="180" cy="180" r="5" fill="#E63917"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6.1 Infinite Marquee Ticker (2 div identik) -->
+    <section class="marquee-band" aria-hidden="true">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span class="marquee-text">WEB DEVELOPMENT</span>
+          <span class="marquee-text text-accent">&bull;</span>
+          <span class="marquee-text">10 RPL 2</span>
+          <span class="marquee-text text-accent">&bull;</span>
+          <span class="marquee-text text-accent">SMKN 1 CIBINONG</span>
+          <span class="marquee-text">&bull;</span>
+          <span class="marquee-text">KARYA &amp; CATATAN</span>
+          <span class="marquee-text text-accent">&bull;</span>
+        </div>
+        <div class="marquee-group">
+          <span class="marquee-text">WEB DEVELOPMENT</span>
+          <span class="marquee-text text-accent">&bull;</span>
+          <span class="marquee-text">10 RPL 2</span>
+          <span class="marquee-text text-accent">&bull;</span>
+          <span class="marquee-text text-accent">SMKN 1 CIBINONG</span>
+          <span class="marquee-text">&bull;</span>
+          <span class="marquee-text">KARYA &amp; CATATAN</span>
+          <span class="marquee-text text-accent">&bull;</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5.4 Stepped Impact Counters -->
+    <section id="stats-section" class="section stats-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">RINGKASAN PROFIL</p>
+          <h2 id="stats-heading" class="section-title">
+            STATISTIK <span class="text-accent">PORTOFOLIO</span>
+          </h2>
+        </div>
+
+        <div id="stats-grid" class="stats-grid">
+          <article class="stat-card card-overlay-fade reveal">
+            <p class="stat-number">
+              <span id="stat-portfolios-count" class="stat-counter" data-target="0">0</span><span class="text-accent">+</span>
+            </p>
+            <div class="stat-meta">
+              <h3 class="stat-label">Karya &amp; Catatan</h3>
+              <p class="stat-sub">Total arsip yang dipublikasikan</p>
+            </div>
+          </article>
+
+          <article class="stat-card card-overlay-fade reveal">
+            <p class="stat-number">
+              <span id="stat-categories-count" class="stat-counter" data-target="0">0</span>
+            </p>
+            <div class="stat-meta">
+              <h3 class="stat-label">Kategori Aktif</h3>
+              <p class="stat-sub">Proyek, ulasan, dan catatan belajar</p>
+            </div>
+          </article>
+
+          <article class="stat-card card-overlay-fade is-tallest reveal">
+            <p class="stat-number">
+              <span id="stat-focus-count" class="stat-counter" data-target="3">0</span>
+            </p>
+            <div class="stat-meta">
+              <h3 class="stat-label">Fokus Utama</h3>
+              <p class="stat-sub">Web dev, kreativitas, dan target belajar</p>
+            </div>
+          </article>
+
+          <article class="stat-card card-overlay-fade reveal">
+            <p class="stat-number">
+              <span id="stat-grade-count" class="stat-counter" data-target="10">0</span><span class="text-accent">RPL</span>
+            </p>
+            <div class="stat-meta">
+              <h3 class="stat-label">Tingkat Kelas</h3>
+              <p class="stat-sub">Siswa SMKN 1 Cibinong (10 RPL 2)</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Section 3 Fokus Utama (5.3 Sticky Split Layout + Grid 3 Kolom) -->
+    <section id="focus-section" class="section">
+      <div class="container focus-split">
+        <div class="focus-sticky-col reveal">
+          <p class="eyebrow">BIDANG KETERTARIKAN</p>
+          <h2 id="focus-heading" class="section-title">
+            FOKUS &amp; <span class="text-accent">MINAT</span>
+          </h2>
+          <p class="focus-lead">
+            Tiga pilar utama yang sedang saya pelajari dan tekuni selama menempuh jurusan Rekayasa Perangkat Lunak.
+          </p>
+          <a href="#portfolio-section" class="btn btn-outline">
+            <span>Lihat Karya</span>
+          </a>
+        </div>
+
+        <div id="focus-grid" class="focus-cards-grid">
+          <article id="focus-card-1" class="card service-card card-overlay-fade reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="44" height="44" viewBox="0 0 24 24" fill="none">
+                <path d="M8 9L4 12L8 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M16 9L20 12L16 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M14 5L10 19" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 id="focus-title-1" class="card-title">Web Development</h3>
+            <p id="focus-desc-1" class="card-text">
+              Di bidang Web Development, aku sedang mempelajari tentang CSS semantik dan aku sekarang mulai belajar JavaScript melalui YouTube.
+            </p>
+          </article>
+
+          <article id="focus-card-2" class="card service-card card-overlay-fade reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="44" height="44" viewBox="0 0 24 24" fill="none">
+                <rect x="3" y="7" width="18" height="12" rx="4" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M8 13H10M9 12V14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                <circle cx="15.5" cy="12" r="0.8" fill="currentColor"/>
+                <circle cx="17" cy="14" r="0.8" fill="currentColor"/>
+              </svg>
+            </div>
+            <h3 id="focus-title-2" class="card-title">Hobi &amp; Kreativitas</h3>
+            <p id="focus-desc-2" class="card-text">
+              Di luar jam pelajaran, aku sering menghabiskan waktu di depan komputer atau di kamar untuk mendengarkan musik, bermain game, ataupun menonton film.
+            </p>
+          </article>
+
+          <article id="focus-card-3" class="card service-card card-overlay-fade reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="44" height="44" viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.5"/>
+                <circle cx="12" cy="12" r="4.5" stroke="currentColor" stroke-width="1.5"/>
+                <circle cx="12" cy="12" r="1.2" fill="currentColor"/>
+              </svg>
+            </div>
+            <h3 id="focus-title-3" class="card-title">Target Belajar</h3>
+            <p id="focus-desc-3" class="card-text">
+              Selama kelas 10, tujuanku adalah untuk dapat membuat web dinamis buatanku sendiri dengan bermodalkan ilmu yang telah aku pelajari.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Galeri / Daftar Karya Dinamis (Read) -->
+    <section id="portfolio-section" class="section section-surface">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">GALERI &amp; ARSIP</p>
+          <h2 id="portfolio-heading" class="section-title">
+            KARYA &amp; <span class="text-accent">CATATAN</span>
+          </h2>
+        </div>
+        <p id="portfolio-status" class="status-text" aria-live="polite"></p>
+        <div id="portfolio-grid" class="grid-3 portfolio-stagger-grid"></div>
+      </div>
+    </section>
+
+    <!-- 4. Section Penutup -->
+    <section id="closing-section" class="section">
+      <div class="container">
+        <div class="closing-section card-overlay-fade reveal">
+          <p class="eyebrow">PRINSIP &amp; MOTTO</p>
+          <blockquote id="closing-motto" class="motto-quote">
+            "Pengalaman adalah guru terbaik untuk memahami sesuatu."
+          </blockquote>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 5. Footer dengan Mega Wordmark -->
+  <footer id="main-footer" class="site-footer">
+    <div class="container">
+      <div class="mega-wordmark" aria-hidden="true">
+        RHAMADANI<span class="text-accent">.</span>
+      </div>
+      <div class="footer-inner">
+        <p id="footer-copyright" class="footer-copy">
+          &copy; 2026 Muhammad Rhamadani.
+        </p>
+        <a id="admin-login-link" class="footer-admin-link" href="admin.html">
+          Admin Login
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal Detail Karya -->
+  <div
+    id="detail-modal"
+    class="modal-overlay"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    hidden
+  >
+    <div id="modal-dialog" class="modal-dialog">
+      <button
+        id="modal-close-btn"
+        class="modal-close-btn"
+        type="button"
+        aria-label="Tutup detail karya"
+      >
+        &times;
+      </button>
+      <div class="modal-image-wrap">
+        <img
+          id="modal-image"
+          class="modal-image"
+          src="https://placehold.co/600x400"
+          alt=""
+        >
+      </div>
+      <div id="modal-body" class="modal-body">
+        <span id="modal-category" class="category-badge"></span>
+        <h3 id="modal-title" class="modal-title"></h3>
+        <div id="modal-content" class="modal-content"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="app.js"></script>
+</body>
+</html>

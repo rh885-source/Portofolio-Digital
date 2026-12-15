@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Mini CMS — Muhammad Rhamadani</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="admin-page">
+  <main id="admin-main">
+    <!-- Section Login (Tampil jika belum login) -->
+    <section id="login-section" class="auth-section">
+      <div class="container auth-container">
+        <div id="login-card" class="card auth-card card-overlay-fade">
+          <p class="eyebrow">CMS ACCESS / AUTHENTICATION</p>
+          <h1 id="login-heading" class="section-title auth-title">
+            LOGIN <span class="text-accent">ADMIN</span>
+          </h1>
+          <p id="login-subtitle" class="status-text">
+            Masuk untuk mengelola konten portofolio.
+          </p>
+
+          <form id="login-form" class="form-stack">
+            <div class="form-group">
+              <label for="login-email">Email</label>
+              <input
+                id="login-email"
+                type="email"
+                name="email"
+                placeholder="admin@contoh.com"
+                required
+                autocomplete="email"
+              >
+            </div>
+
+            <div class="form-group">
+              <label for="login-password">Password</label>
+              <input
+                id="login-password"
+                type="password"
+                name="password"
+                placeholder="Masukkan password"
+                required
+                autocomplete="current-password"
+              >
+            </div>
+
+            <p id="login-error" class="feedback-text error-text" role="alert" hidden></p>
+
+            <button id="login-submit-btn" class="btn btn-primary btn-full" type="submit">
+              <span class="btn-label">Masuk</span>
+              <span class="btn-icon" aria-hidden="true">
+                <svg width="10" height="10" viewBox="0 0 24 24" fill="none">
+                  <path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+            </button>
+          </form>
+
+          <p class="auth-back-wrap">
+            <a id="login-back-link" class="text-link" href="index.html">
+              &larr; Kembali ke Portofolio
+            </a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dashboard Mini CMS (Tampil jika sudah login) -->
+    <section id="cms-dashboard" class="cms-dashboard" hidden>
+      <!-- Sticky Glass Admin Header -->
+      <header id="admin-header" class="navbar admin-header-bar">
+        <div class="container admin-header-inner">
+          <div class="admin-brand-group">
+            <p class="eyebrow">MINI CMS CONSOLE</p>
+            <h1 id="dashboard-heading" class="admin-heading">
+              DASHBOARD <span class="text-accent">ADMIN</span>
+            </h1>
+            <p id="admin-user-info" class="admin-user-meta"></p>
+          </div>
+
+          <div id="admin-header-actions" class="admin-actions">
+            <a id="back-to-portfolio-link" class="btn btn-outline btn-sm" href="index.html">
+              Lihat Portofolio
+            </a>
+            <button id="logout-btn" class="btn btn-primary btn-sm" type="button">
+              <span>Logout</span>
+              <span class="btn-icon" aria-hidden="true">
+                <svg width="10" height="10" viewBox="0 0 24 24" fill="none">
+                  <path d="M9 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V5C3 4.46957 3.21071 3.96086 3.58579 3.58579C3.96086 3.21071 4.46957 3 5 3H9M16 17L21 12M21 12L16 7M21 12H9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <!-- 12-Column Editorial Split Workspace -->
+      <div class="container admin-workspace">
+        <div class="admin-grid">
+          <!-- Form Tambah Konten (5 Kolom Sticky Kiri) -->
+          <section id="add-content-section" class="card admin-panel admin-form-panel">
+            <p class="eyebrow">CREATE ENTRY</p>
+            <h2 id="add-content-heading" class="card-title admin-panel-title">
+              Tambah Konten Baru
+            </h2>
+
+            <form id="add-content-form" class="form-stack">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="input-title">Judul</label>
+                  <input
+                    id="input-title"
+                    type="text"
+                    name="title"
+                    placeholder="Contoh: Proyek Web Landing Page"
+                    required
+                  >
+                </div>
+
+                <div class="form-group">
+                  <label for="input-category">Kategori</label>
+                  <input
+                    id="input-category"
+                    type="text"
+                    name="category"
+                    list="category-suggestions"
+                    placeholder="Proyek Web / Ilustrasi / Ulasan Game / Catatan Belajar"
+                    required
+                  >
+                  <datalist id="category-suggestions">
+                    <option value="Proyek Web"></option>
+                    <option value="Galeri &amp; Ilustrasi"></option>
+                    <option value="Ulasan Game"></option>
+                    <option value="Catatan Belajar"></option>
+                  </datalist>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="input-image-file">Upload Foto (JPG, PNG, WEBP, GIF)</label>
+                <div class="file-upload-box">
+                  <input
+                    id="input-image-file"
+                    type="file"
+                    name="image_file"
+                    accept="image/png, image/jpeg, image/webp, image/gif"
+                  >
+                  <div id="image-file-preview-wrap" class="file-preview-wrap" hidden>
+                    <img id="image-file-preview" class="file-preview-img" src="" alt="Preview foto yang dipilih">
+                    <div class="file-preview-meta">
+                      <span id="image-file-name" class="file-preview-name"></span>
+                      <button id="clear-image-file-btn" class="btn-danger btn-xs" type="button">
+                        Hapus File
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="input-image-url">Atau URL Gambar (Opsional)</label>
+                <input
+                  id="input-image-url"
+                  type="url"
+                  name="image_url"
+                  placeholder="https://example.com/gambar.jpg (kosongkan untuk gambar default)"
+                >
+              </div>
+
+              <div class="form-group">
+                <label for="input-summary">Ringkasan Singkat</label>
+                <input
+                  id="input-summary"
+                  type="text"
+                  name="summary"
+                  placeholder="Ringkasan singkat yang muncul di kartu portofolio"
+                  required
+                >
+              </div>
+
+              <div class="form-group">
+                <label for="input-content">Isi Lengkap</label>
+                <textarea
+                  id="input-content"
+                  name="content"
+                  rows="5"
+                  placeholder="Tulis penjelasan lengkap proyek, ulasan, atau catatan belajar di sini..."
+                  required
+                ></textarea>
+              </div>
+
+              <p id="form-feedback" class="feedback-text" aria-live="polite" hidden></p>
+
+              <button id="add-content-btn" class="btn btn-primary btn-full" type="submit">
+                <span class="btn-label">Simpan Konten</span>
+                <span class="btn-icon" aria-hidden="true">
+                  <svg width="10" height="10" viewBox="0 0 24 24" fill="none">
+                    <path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+              </button>
+            </form>
+          </section>
+
+          <!-- Daftar Kelola & Hapus Konten (7 Kolom Kanan) -->
+          <section id="manage-content-section" class="card admin-panel admin-list-panel">
+            <div class="admin-panel-head">
+              <div>
+                <p class="eyebrow">MANAGE ARCHIVE</p>
+                <h2 id="manage-content-heading" class="card-title admin-panel-title">
+                  Daftar Konten
+                </h2>
+              </div>
+              <p id="admin-list-status" class="status-pill" aria-live="polite"></p>
+            </div>
+
+            <div class="table-wrap">
+              <table id="admin-content-table" class="admin-table">
+                <thead>
+                  <tr>
+                    <th>Judul</th>
+                    <th>Kategori</th>
+                    <th>Ringkasan</th>
+                    <th>Aksi</th>
+                  </tr>
+                </thead>
+                <tbody id="admin-content-list"></tbody>
+              </table>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="app.js"></script>
+</body>
+</html>
